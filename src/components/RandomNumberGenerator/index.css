@@ -1,0 +1,51 @@
+/* Write your CSS here */
+.div1 {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/random-no-generator-bg.png');
+  height: 100vh;
+  width: 100vw;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.div2 {
+  padding: 10px;
+  width: 400px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #cdcdcc;
+  border-radius: 10px;
+  border-width: 2px;
+}
+.h1 {
+  font-size: 40px;
+  color: #0b69ff;
+}
+
+.p1 {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #07132c;
+  text-align: center;
+}
+.btn {
+  text-align: center;
+  padding:20px;
+  font-size:15px;
+  width: 100px;
+  height:100%;
+  background-color: #0b69ff;
+  color: #ffffff;
+  border-radius: 10px;
+  border-width: 0px;
+}
+
+.p2 {
+  font-size: 45px;
+  color: #0b69ff;
+  font-weight: bold;
+}
